@@ -1,0 +1,13 @@
+{
+  "name": "iac-scripts",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "gap-report": "tsx --env-file=.env keycloak-gap-report.ts"
+  },
+  "dependencies": {
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.3",
+    "@types/node": "^22.0.0"
+  }
+}
